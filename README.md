@@ -2,6 +2,8 @@
 
 <h1>tvOS Launcher Ecosystem Apps for Android TV</h1>
 
+<p><strong>⚠️ Compatibility note:</strong> Some apps in this ecosystem only work with the companion tvOS Launcher installed.</p>
+
 <p><strong>A collection of Android TV apps designed for the big screen, the remote, and everyday use.</strong></p>
 
 <p>
