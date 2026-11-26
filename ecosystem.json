@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "id": "airplay",
+      "name": "AirPlay for tvOS",
+      "packageName": "com.huymup.airplay",
+      "packageAliases": [
+        "com.huymup.airplayfortvoslauncher"
+      ],
+      "assetPatterns": [
+        "(?i).*airplay.*\\.apk"
+      ],
+      "initialVersionName": "1.0.0",
+      "initialVersionCode": 1000
+    },
+    {
+      "id": "photos",
+      "name": "Photos",
+      "packageName": "com.huymup.photo",
+      "packageAliases": [
+        "com.album.huymup"
+      ],
+      "assetPatterns": [
+        "(?i).*(apple[-_ ]?photo|photos?).*\\.apk"
+      ],
+      "initialVersionName": "1.0.0",
+      "initialVersionCode": 1000
+    },
+    {
+      "id": "apple_music",
+      "name": "Apple Music",
+      "packageName": "com.huymup.applemusic",
+      "packageAliases": [
+        "com.applemusic.huymup"
+      ],
+      "assetPatterns": [
+        "(?i).*apple[-_ ]?music.*\\.apk"
+      ],
+      "initialVersionName": "1.0.0",
+      "initialVersionCode": 1000
+    }
+  ]
+}
